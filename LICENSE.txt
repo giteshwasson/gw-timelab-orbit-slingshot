@@ -1,12 +1,12 @@
 Orbit Slingshot — GW TimeLab
-Copyright © 2026 Gitesh Wasson / GW TimeLab. All rights reserved.
+Copyright © 2026 GW TimeLab. All rights reserved.
 
 Orbit Slingshot is free to play at the official link:
 https://giteshwasson.github.io/gw-timelab-orbit-slingshot/
 
 No copying, redistribution, modification, re-hosting or commercial use
 of this game, its code, artwork, audio or other assets is permitted
-without prior written permission from Gitesh Wasson.
+without prior written permission from GW TimeLab.
 
 Playing the game at the official link is welcome and free. This licence
 grants no other rights.

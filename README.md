@@ -11,7 +11,7 @@ More space, history and science on **GW TimeLab** on YouTube.
 
 ## Licence
 
-Copyright © 2026 Gitesh Wasson / GW TimeLab. **All rights reserved.**
+Copyright © 2026 GW TimeLab. **All rights reserved.**
 Free to play at the official link above. No copying, redistribution,
 modification, re-hosting or commercial use without prior written
 permission. See [LICENSE.txt](LICENSE.txt).
